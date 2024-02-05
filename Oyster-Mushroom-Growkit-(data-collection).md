@@ -1,0 +1,1 @@
+I have Oyster Mushroom bread from Rotterzwam (rotterzwam.nl) (Where I bought the entire growkit). However, I did not think about collecting data at that time.. 
